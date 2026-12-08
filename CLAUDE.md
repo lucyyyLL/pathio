@@ -1,7 +1,7 @@
 # Pathio website: context for Claude Code
 
 ## The project
-Pathio (renamed from WalkAbout in Dec 2026; files, folders and the email still say walkabout) is an AI-powered indoor navigation platform for complex, multi-level, multi-building environments
+Pathio (renamed from WalkAbout in Dec 2026; files and folders still say walkabout) is an AI-powered indoor navigation platform for complex, multi-level, multi-building environments
 (campuses first, then hospitals; later transit, airports, malls). It guides people from the street to the exact room
 on one continuous route, with routes tailored to how they move (step-free, stroller-friendly, cart/luggage,
 fewest level changes, fastest; profiles combine). Accessibility for people with disabilities, older adults and
@@ -90,7 +90,7 @@ There is **no working demo yet**: the site uses GIFs/videos of the intended visi
 - Text placeholders: `<span class="ph">[...]</span>` (yellow highlight). Replace the text and remove the span.
 - Media slots: `<figure class="media" data-ph="...">`. Put `<video autoplay muted loop playsinline poster=... aria-label=...>`
   or `<img alt=...>` inside. Suggested filenames in `assets/media/README.md`. Keep clips small (720p H.264, a few MB).
-- Team email: walkabout.nav@gmail.com (footer, "Pilot with us", Accessibility note).
+- Team email walkabout.nav@gmail.com was removed from the site for now (footer, "Pilot with us" buttons, Accessibility note); add it back there when the team is ready.
 - Waitlist / "Is my building mapped?" forms are front-end only. Connect a form service (Formspree, Google Forms) at
   the `TODO` in `assets/js/main.js`; the `MAPPED` array there lists venues that return "being mapped".
 
