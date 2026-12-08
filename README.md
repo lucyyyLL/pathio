@@ -1,4 +1,4 @@
-# WalkAbout website (draft)
+# Pathio website (draft)
 
 A static site: **Navigate** (`navigate.html`, where the site starts), **Technology**, **Accessibility** and **About**. `index.html` only redirects to Navigate.
 No build step and no dependencies: plain HTML, CSS and JavaScript, ready for GitHub Pages.

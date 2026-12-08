@@ -1,7 +1,7 @@
-# WalkAbout website: context for Claude Code
+# Pathio website: context for Claude Code
 
 ## The project
-WalkAbout is an AI-powered indoor navigation platform for complex, multi-level, multi-building environments
+Pathio (renamed from WalkAbout in Dec 2026; files, folders and the email still say walkabout) is an AI-powered indoor navigation platform for complex, multi-level, multi-building environments
 (campuses first, then hospitals; later transit, airports, malls). It guides people from the street to the exact room
 on one continuous route, with routes tailored to how they move (step-free, stroller-friendly, cart/luggage,
 fewest level changes, fastest; profiles combine). Accessibility for people with disabilities, older adults and
@@ -44,11 +44,11 @@ There is **no working demo yet**: the site uses GIFs/videos of the intended visi
   routes → section → blue dot). Layers use `data-draw` / `data-in` / `data-out` / `data-dim` = step number; logic in
   `main.js`. Phones and reduced motion get a plain list beside a still of step 4.
   After the pipeline (inside the "The technology" tab, one `.pin-scope`): "Under the hood" pins → the roadmap slides over
-  it → "Bring WalkAbout to your campus" slides over the roadmap. Roadmap (`.roadmap`): a blue route winds up across the
+  it → "Bring Pathio to your campus" slides over the roadmap. Roadmap (`.roadmap`): a blue route winds up across the
   full page width (smooth curve, peaks and valleys); while it pins, scrolling moves a dot along it and each milestone lights up as it passes. Milestones are broad phases (Now: pilot on one campus;
   Then: build it with the community; Next: more campuses and hospitals; Later: wherever people need to arrive).
   Pinning needs ≥901px wide and ≥720px tall; otherwise, and with reduced motion, the full route shows (list on phones).
-  The robots section was removed. Each tab ends with its own "Bring WalkAbout to your campus" section.
+  The robots section was removed. Each tab ends with its own "Bring Pathio to your campus" section.
   `accessibility.html`: every section from the heading to "What we build from it" chains the same transition:
   each pins (`.pin-hold`, tall ones `.pin-hold--tall` stick by their bottom edge), a `.pin-gap` spacer holds it,
   and the next `.cover-up` slides over through a white fade, all inside one `.pin-scope`. A justified word wall (page column
@@ -79,7 +79,7 @@ There is **no working demo yet**: the site uses GIFs/videos of the intended visi
   walking routes). Signal yellow `#F5B700` survives only as a small level-change marker.
 - Typeface: Futura PT (Adobe Fonts; kit link still to be added in each page `<head>`), with Jost from Google Fonts
   as the free stand-in.
-  Slightly open letter spacing (`--track`). The header logo is the word "WalkAbout" only, no mark.
+  Slightly open letter spacing (`--track`). The header logo is the word "Pathio" only, no mark.
 - Numbered markers only for real sequences (How it works, pipeline, roadmap).
 - Accessibility is non-negotiable: skip link, visible focus, semantic landmarks, alt text / aria-labels on media,
   captions on any narrated video, reduced-motion support, WCAG AA contrast.

@@ -1,4 +1,4 @@
-/* WalkAbout: Accessibility page "voices" wall.
+/* Pathio: Accessibility page "voices" wall.
    Every item is a real answer from the November 2026 questionnaire.
    Never show how many people answered, or anything about where or in what language they answered.
    k: "q" = open answer (q = full text), "s" = multiple-choice result (v = %, d = what it means).

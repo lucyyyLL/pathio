@@ -5,7 +5,7 @@ Suggested file names (match the labels on each placeholder):
 | Page | Slot | Ratio | Suggested file |
 |---|---|---|---|
 | Home | Scenario clips (5) | 4:5 | `scenario-elevator.mp4`, `scenario-stroller.mp4`, `scenario-bridge.mp4`, `scenario-tunnel.mp4`, `scenario-luggage.mp4` |
-| Home | Meet WalkAbout | 16:9 | `meet.mp4` (or the rendered `walkabout-demo.mp4`, source in `tools/demo-video/`) |
+| Home | Meet Pathio | 16:9 | `meet.mp4` (or the rendered `walkabout-demo.mp4`, source in `tools/demo-video/`) |
 | Home, Navigate | Engine teaser | 16:9 | `plan-to-3d.mp4` |
 | Navigate | Hero | 1:1 | `navigate-hero.mp4` |
 | Navigate | How it works (4) | 16:9 | `how-1-search.mp4` … `how-4-section.mp4` |

@@ -1,4 +1,4 @@
-/* WalkAbout — shared interactions (no dependencies) */
+/* Pathio — shared interactions (no dependencies) */
 (function () {
   "use strict";
 

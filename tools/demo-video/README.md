@@ -14,5 +14,5 @@ Scenes: "Where to?" → phone: type origin and destination (Fastest is the defau
 rotating white model. The Fastest route draws first: main entrance with 4 steps, then stairs to Level 3 (5 min, arrive 9:46).
 Then "Stroller" is tapped in the profile bar: the stairs route fades to grey and a new route draws along the sidewalk, up the 1:12 ramp,
 through the side door and elevator (yellow level marker), across the 3rd-floor bridge to E51 Room 345 (6 min, arrive 9:47) →
-white dissolve → AR on the phone in a corridor (focus blur on the world, ETA, section view card) → "WalkAbout" end card.
+white dissolve → AR on the phone in a corridor (focus blur on the world, ETA, section view card) → "Pathio" end card.
 It keeps a "Concept visualization" label in the corner, because there is no working demo yet.
