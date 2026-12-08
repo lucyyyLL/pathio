@@ -90,7 +90,7 @@ There is **no working demo yet**: the site uses GIFs/videos of the intended visi
 - Text placeholders: `<span class="ph">[...]</span>` (yellow highlight). Replace the text and remove the span.
 - Media slots: `<figure class="media" data-ph="...">`. Put `<video autoplay muted loop playsinline poster=... aria-label=...>`
   or `<img alt=...>` inside. Suggested filenames in `assets/media/README.md`. Keep clips small (720p H.264, a few MB).
-- Team email walkabout.nav@gmail.com was removed from the site for now (footer, "Pilot with us" buttons, Accessibility note); add it back there when the team is ready.
+- Team email: walkabout.nav@gmail.com in the "Pilot with us" buttons and the Accessibility note. Not in the footer (removed at the team's request).
 - Waitlist / "Is my building mapped?" forms are front-end only. Connect a form service (Formspree, Google Forms) at
   the `TODO` in `assets/js/main.js`; the `MAPPED` array there lists venues that return "being mapped".
 
